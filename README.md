@@ -1,4 +1,4 @@
-# Ecommerce Delivery App
+# Ecommerce Delivery App with Firebase login
 
 A complete **Flutter Ecommerce & Food Delivery App** built with **Provider State Management**, integrated with **Firebase Authentication** and **Google Sign-In**, along with a clean and responsive UI.  
 The app allows users to browse products, add to cart, place orders, and get real-time delivery updates.
